@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECT WX — Centro Clínico Premium</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">WX</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <header id="header">
+    <div class="header-top">
+      <div class="container">
+        <span><i class="fas fa-phone"></i> Línea de emergencias: <strong>0800-100-200</strong></span>
+        <span><i class="fas fa-clock"></i> Atención 24/7 en todas nuestras sedes</span>
+        <span><i class="fas fa-map-marker-alt"></i> 15 sedes a nivel nacional</span>
+      </div>
+    </div>
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="#inicio" class="logo">
+          <span class="logo-mark">PROJECT</span>
+          <span class="logo-wx">WX</span>
+          <span class="logo-tag">Centro Clínico</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li class="has-dropdown">
+            <a href="#servicios">Servicios <i class="fas fa-chevron-down"></i></a>
+            <div class="dropdown">
+              <a href="#servicios"><i class="fas fa-stethoscope"></i> Medicina General</a>
+              <a href="#servicios"><i class="fas fa-baby"></i> Pediatría</a>
+              <a href="#servicios"><i class="fas fa-heart"></i> Cardiología</a>
+              <a href="#servicios"><i class="fas fa-brain"></i> Neurología</a>
+              <a href="#servicios"><i class="fas fa-eye"></i> Oftalmología</a>
+              <a href="#servicios"><i class="fas fa-plus-circle"></i> Ver todos los servicios</a>
+            </div>
+          </li>
+          <li><a href="#sedes">Sedes</a></li>
+          <li><a href="#staff">Staff Médico</a></li>
+          <li><a href="#planes">Planes de Salud</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#trabaja">Trabaja con Nosotros</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn-ghost" onclick="openModal('loginModal')"><i class="fas fa-user"></i> Iniciar Sesión</button>
+          <button class="btn-outline" onclick="openModal('registerModal')">Registrarse</button>
+          <button class="btn-primary pulse-btn" onclick="openModal('citaModal')"><i class="fas fa-calendar-plus"></i> Agendar Cita</button>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1920&q=80" alt="Centro Clínico" class="hero-img" />
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> Tecnología de vanguardia al servicio de tu salud
+      </div>
+      <h1 class="hero-title reveal">
+        Tu salud,<br />
+        <span class="gradient-text">nuestra prioridad</span><br />
+        <span class="hero-subtitle-line">absoluta.</span>
+      </h1>
+      <p class="hero-desc reveal">
+        Centro clínico multiespecialidad con más de 15 sedes a nivel nacional. Médicos de excelencia,
+        tecnología de primer nivel y atención personalizada para ti y toda tu familia.
+      </p>
+      <div class="hero-actions reveal">
+        <button class="btn-primary btn-lg" onclick="openModal('citaModal')">
+          <i class="fas fa-calendar-plus"></i> Agendar Cita Ahora
+        </button>
+        <button class="btn-glass btn-lg" onclick="scrollToSection('servicios')">
+          <i class="fas fa-play-circle"></i> Ver Servicios
+        </button>
+        <button class="btn-glass btn-lg" onclick="scrollToSection('sedes')">
+          <i class="fas fa-map-marker-alt"></i> Conocer Sedes
+        </button>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-item">
+          <span class="stat-num" data-target="50000">0</span><span>+</span>
+          <span class="stat-label">Pacientes atendidos</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="150">0</span><span>+</span>
+          <span class="stat-label">Médicos especialistas</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="15">0</span><span>+</span>
+          <span class="stat-label">Sedes en Perú</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="20">0</span><span>+</span>
+          <span class="stat-label">Especialidades médicas</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Desplázate hacia abajo</span>
+      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+    </div>
+  </section>
+
+  <section id="nosotros" class="section-nosotros">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">¿Quiénes somos?</div>
+        <h2>Un centro clínico que<br /><span class="accent">transforma vidas</span></h2>
+        <p>Somos más que un centro médico. Somos un equipo comprometido con ofrecer atención de excelencia, tecnología innovadora y un trato profundamente humano.</p>
+      </div>
+      <div class="nosotros-grid">
+        <div class="nosotros-img-col reveal">
+          <div class="img-frame">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=800&q=80" alt="Centro Clínico PROJECT WX" />
+            <div class="img-badge"><i class="fas fa-award"></i> Acreditación Internacional</div>
+          </div>
+          <div class="img-mini-cards">
+            <div class="mini-card reveal">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <strong>Seguridad Garantizada</strong>
+                <span>Protocolos certificados</span>
+              </div>
+            </div>
+            <div class="mini-card reveal">
+              <i class="fas fa-microscope"></i>
+              <div>
+                <strong>Alta Tecnología</strong>
+                <span>Equipamiento de última generación</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nosotros-text-col reveal">
+          <div class="pilares">
+            <div class="pilar">
+              <div class="pilar-icon"><i class="fas fa-eye"></i></div>
+              <div>
+                <h4>Visión</h4>
+                <p>Ser el centro clínico referente en el Perú, reconocido por su excelencia médica, innovación tecnológica y profundo compromiso humano con cada paciente.</p>
+              </div>
+            </div>
+            <div class="pilar">
+              <div class="pilar-icon"><i class="fas fa-bullseye"></i></div>
+              <div>
+                <h4>Misión</h4>
+                <p>Brindar atención médica integral, accesible y de altísima calidad, con un equipo de profesionales comprometidos y tecnología de vanguardia al servicio de la vida.</p>
+              </div>
+            </div>
+            <div class="pilar">
+              <div class="pilar-icon"><i class="fas fa-heart"></i></div>
+              <div>
+                <h4>Valores</h4>
+                <p>Excelencia, integridad, empatía, innovación y compromiso. Trabajamos con vocación de servicio y respeto absoluto hacia cada paciente y su familia.</p>
+              </div>
+            </div>
+            <div class="pilar">
+              <div class="pilar-icon"><i class="fas fa-handshake"></i></div>
+              <div>
+                <h4>Compromiso</h4>
+                <p>Garantizamos una experiencia de atención cálida, eficiente y transparente, donde el paciente siempre es el centro de cada decisión.</p>
+              </div>
+            </div>
+          </div>
+          <div class="cualidades">
+            <div class="cualidad-tag"><i class="fas fa-check"></i> Medicina Preventiva</div>
+            <div class="cualidad-tag"><i class="fas fa-check"></i> Atención 24/7</div>
+            <div class="cualidad-tag"><i class="fas fa-check"></i> Telemedicina</div>
+            <div class="cualidad-tag"><i class="fas fa-check"></i> Laboratorio Propio</div>
+            <div class="cualidad-tag"><i class="fas fa-check"></i> Imágenes Digitales</div>
+            <div class="cualidad-tag"><i class="fas fa-check"></i> Plataforma Digital</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section-servicios">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">¿Qué ofrecemos?</div>
+        <h2>Servicios médicos<br /><span class="accent">de excelencia</span></h2>
+        <p>Más de 20 especialidades médicas disponibles con los mejores profesionales del país.</p>
+      </div>
+      <div class="servicios-filters reveal">
+        <button class="filter-btn active" data-cat="all">Todos</button>
+        <button class="filter-btn" data-cat="general">Atención General</button>
+        <button class="filter-btn" data-cat="especialidad">Especialidades</button>
+        <button class="filter-btn" data-cat="diagnostico">Diagnóstico</button>
+        <button class="filter-btn" data-cat="bienestar">Bienestar</button>
+        <button class="filter-btn" data-cat="urgencia">Urgencias</button>
+        <button class="filter-btn" data-cat="prevencion">Prevención</button>
+      </div>
+      <div class="servicios-grid" id="serviciosGrid">
+        </div>
+    </div>
+  </section>
+
+  <section id="staff" class="section-staff">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Nuestro equipo</div>
+        <h2>Staff médico<br /><span class="accent">de primer nivel</span></h2>
+        <p>Contamos con especialistas certificados, comprometidos con tu bienestar.</p>
+      </div>
+      <div class="staff-grid" id="staffGrid">
+        </div>
+    </div>
+  </section>
+
+  <section id="sedes" class="section-sedes">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Cobertura nacional</div>
+        <h2>15 sedes en todo<br /><span class="accent">el Perú</span></h2>
+        <p>Encuentra el centro más cercano y agenda tu cita en minutos.</p>
+      </div>
+      <div class="sedes-filter reveal">
+        <button class="filter-btn active" data-region="all">Todas las sedes</button>
+        <button class="filter-btn" data-region="lima">Lima</button>
+        <button class="filter-btn" data-region="norte">Norte</button>
+        <button class="filter-btn" data-region="sur">Sur</button>
+        <button class="filter-btn" data-region="oriente">Oriente</button>
+      </div>
+      <div class="sedes-grid" id="sedesGrid">
+        </div>
+    </div>
+  </section>
+
+  <section id="planes" class="section-planes">
+    <div class="planes-bg">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag light">Cobertura integral</div>
+          <h2 style="color:#fff">Planes de salud para<br /><span class="accent-light">cada estilo de vida</span></h2>
+          <p style="color:rgba(255,255,255,0.8)">Escoge el plan que mejor se adapta a ti y tu familia. Todos nuestros planes incluyen beneficios exclusivos.</p>
+        </div>
+        <div class="planes-grid" id="planesGrid">
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="noticias" class="section-noticias">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Blog clínico</div>
+        <h2>Noticias y consejos<br /><span class="accent">para tu salud</span></h2>
+        <p>Mantente informado con contenido médico de calidad elaborado por nuestros especialistas.</p>
+      </div>
+      <div class="noticias-grid" id="noticiasGrid">
+        </div>
+    </div>
+  </section>
+
+  <section id="trabaja" class="section-trabaja">
+    <div class="container">
+      <div class="trabaja-inner">
+        <div class="trabaja-left reveal">
+          <div class="section-tag">Únete al equipo</div>
+          <h2>Trabaja con<br /><span class="accent">nosotros</span></h2>
+          <p>Forma parte de un equipo médico de excelencia. Ofrecemos desarrollo profesional, beneficios competitivos y un ambiente de trabajo inspirador.</p>
+          <div class="ventajas">
+            <div class="ventaja"><i class="fas fa-graduation-cap"></i><div><strong>Formación continua</strong><span>Capacitaciones y congresos médicos</span></div></div>
+            <div class="ventaja"><i class="fas fa-chart-line"></i><div><strong>Línea de carrera</strong><span>Crecimiento profesional garantizado</span></div></div>
+            <div class="ventaja"><i class="fas fa-users"></i><div><strong>Gran equipo</strong><span>Cultura organizacional de excelencia</span></div></div>
+            <div class="ventaja"><i class="fas fa-shield-alt"></i><div><strong>Beneficios completos</strong><span>Seguro, planilla y más</span></div></div>
+          </div>
+          <div class="areas-contrato">
+            <span>Médicos</span><span>Enfermería</span><span>Administración</span>
+            <span>Laboratorio</span><span>Tecnología</span><span>Recepción</span>
+          </div>
+        </div>
+        <div class="trabaja-right reveal">
+          <div class="form-card">
+            <h3><i class="fas fa-paper-plane"></i> Postula aquí</h3>
+            <form id="trabajaForm" onsubmit="submitForm(event, 'trabaja')">
+              <input type="hidden" name="_subject" value="Nueva postulación a PROJECT WX">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Nombre completo</label>
+                  <input type="text" name="nombre_completo" placeholder="Tu nombre" required />
+                </div>
+                <div class="form-group">
+                  <label>Correo electrónico</label>
+                  <input type="email" name="email" placeholder="projectwx@email.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Teléfono</label>
+                  <input type="tel" name="telefono" placeholder="+51 999 999 999" />
+                </div>
+                <div class="form-group">
+                  <label>Profesión</label>
+                  <input type="text" name="profesion" placeholder="Médico, Enfermero/a..." required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Especialidad (si aplica)</label>
+                <input type="text" name="especialidad" placeholder="Cardiología, Pediatría..." />
+              </div>
+              <div class="form-group">
+                <label>Mensaje o presentación breve</label>
+                <textarea rows="4" name="mensaje" placeholder="Cuéntanos sobre ti y tus motivaciones..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary btn-full">
+                <i class="fas fa-paper-plane"></i> Enviar Postulación
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reclamaciones" class="section-reclamaciones">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Transparencia</div>
+        <h2>Libro de<br /><span class="accent">Reclamaciones</span></h2>
+        <p>Tu opinión es importante. Registra tu reclamo y te responderemos en máximo 15 días hábiles.</p>
+      </div>
+      <div class="reclamaciones-inner">
+        <div class="proceso-pasos reveal">
+          <h3>¿Cómo funciona?</h3>
+          <div class="paso"><div class="paso-num">01</div><div><strong>Completa el formulario</strong><p>Ingresa tus datos y describe tu reclamo de forma clara.</p></div></div>
+          <div class="paso"><div class="paso-num">02</div><div><strong>Envía tu reclamo</strong><p>Tu solicitud quedará registrada en nuestro sistema.</p></div></div>
+          <div class="paso"><div class="paso-num">03</div><div><strong>Confirmación de recepción</strong><p>Recibirás un correo con tu número de caso.</p></div></div>
+          <div class="paso"><div class="paso-num">04</div><div><strong>Revisión interna</strong><p>Nuestro equipo de calidad analizará tu caso.</p></div></div>
+          <div class="paso"><div class="paso-num">05</div><div><strong>Respuesta formal</strong><p>Te contactaremos en el canal de tu preferencia.</p></div></div>
+        </div>
+        <div class="reclamaciones-form reveal">
+          <div class="form-card">
+            <h3><i class="fas fa-book"></i> Registrar Reclamo</h3>
+            <form id="reclamoForm" onsubmit="submitForm(event, 'reclamo')">
+              <input type="hidden" name="_subject" value="Nuevo Reclamo registrado en PROJECT WX">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Nombre completo</label>
+                  <input type="text" name="nombre" placeholder="Tu nombre completo" required />
+                </div>
+                <div class="form-group">
+                  <label>DNI / Documento</label>
+                  <input type="text" name="dni" placeholder="12345678" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Teléfono</label>
+                  <input type="tel" name="telefono" placeholder="+51 999 999 999" required />
+                </div>
+                <div class="form-group">
+                  <label>Correo electrónico</label>
+                  <input type="email" name="email" placeholder="correo@email.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Tipo de reclamo</label>
+                <select name="tipo_reclamo" required>
+                  <option value="">Selecciona el tipo</option>
+                  <option>Atención médica</option>
+                  <option>Tiempo de espera</option>
+                  <option>Cobro incorrecto</option>
+                  <option>Trato del personal</option>
+                  <option>Instalaciones</option>
+                  <option>Resultado de examen</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Sede donde ocurrió</label>
+                <select name="sede" required>
+                  <option value="">Selecciona la sede</option>
+                  <option>Lima Centro</option>
+                  <option>Miraflores</option>
+                  <option>San Isidro</option>
+                  <option>Lima Norte</option>
+                  <option>Lima Sur</option>
+                  <option>Lima Este</option>
+                  <option>Arequipa</option>
+                  <option>Trujillo</option>
+                  <option>Chiclayo</option>
+                  <option>Cusco</option>
+                  <option>Otra sede</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Fecha del incidente</label>
+                <input type="date" name="fecha_incidente" required />
+              </div>
+              <div class="form-group">
+                <label>Descripción del reclamo</label>
+                <textarea rows="5" name="descripcion" placeholder="Describe detalladamente lo ocurrido..." required></textarea>
+              </div>
+              <div class="form-group">
+                <label>Canal de respuesta preferido</label>
+                <div class="radio-group">
+                  <label class="radio-opt"><input type="radio" name="canal_respuesta" value="email" checked /> Correo electrónico</label>
+                  <label class="radio-opt"><input type="radio" name="canal_respuesta" value="telefono" /> Teléfono</label>
+                  <label class="radio-opt"><input type="radio" name="canal_respuesta" value="whatsapp" /> WhatsApp</label>
+                </div>
+              </div>
+              <button type="submit" class="btn-primary btn-full">
+                <i class="fas fa-paper-plane"></i> Enviar Reclamo
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo">
+            <span class="logo-mark">PROJECTS</span>
+            <span class="logo-wx">WXJ</span>
+          </a>
+          <p>Centro clínico premium comprometido con tu salud y bienestar. Atención de excelencia con tecnología de vanguardia.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Accesos rápidos</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#sedes">Sedes</a></li>
+            <li><a href="#staff">Staff Médico</a></li>
+            <li><a href="#planes">Planes de Salud</a></li>
+            <li><a href="#noticias">Noticias</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Servicios destacados</h4>
+          <ul>
+            <li><a href="#servicios">Medicina General</a></li>
+            <li><a href="#servicios">Pediatría</a></li>
+            <li><a href="#servicios">Cardiología</a></li>
+            <li><a href="#servicios">Telemedicina</a></li>
+            <li><a href="#servicios">Laboratorio Clínico</a></li>
+            <li><a href="#servicios">Imágenes Diagnósticas</a></li>
+            <li><a href="#servicios">Urgencias</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <div class="footer-contact">
+            <div><i class="fas fa-phone"></i><span>Emergencias 24/7: <strong>0800-100-200</strong></span></div>
+            <div><i class="fas fa-envelope"></i><span>whomy.xhitf@gmail.com</span></div>
+            <div><i class="fab fa-whatsapp"></i><span>WhatsApp: +51 999 100 200</span></div>
+            <div><i class="fas fa-map-marker-alt"></i><span>Av. Salud 1200, Lima, Perú</span></div>
+          </div>
+          <div class="footer-newsletter">
+            <p>Suscríbete a nuestro boletín</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Tu correo electrónico" />
+              <button class="btn-primary"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 PROJECT WXJ — Centro Clínico Premium. Todos los derechos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos y condiciones</a>
+          <a href="#reclamaciones">Libro de Reclamaciones</a>
+        </div>
+      </div>
+    </div>
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </footer>
+
+  <div class="modal-overlay" id="citaModal">
+    <div class="modal-box modal-cita">
+      <button class="modal-close" onclick="closeModal('citaModal')"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon"><i class="fas fa-calendar-plus"></i></div>
+        <h2>Agendar Cita</h2>
+        <p>Completa el formulario y confirmaremos tu cita en minutos.</p>
+      </div>
+      <form id="citaForm" onsubmit="submitForm(event, 'cita')">
+        <input type="hidden" name="_subject" value="Nueva Reserva de Cita WX">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" name="nombre" placeholder="Nombre y apellidos" required />
+          </div>
+          <div class="form-group">
+            <label>DNI / Documento</label>
+            <input type="text" name="dni" placeholder="12345678" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Teléfono</label>
+            <input type="tel" name="telefono" placeholder="+51 999 999 999" required />
+          </div>
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" name="email" placeholder="correo@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Servicio / Especialidad</label>
+            <select name="especialidad" required>
+              <option value="">Seleccionar servicio</option>
+              <option>Medicina General</option>
+              <option>Pediatría</option>
+              <option>Cardiología</option>
+              <option>Dermatología</option>
+              <option>Ginecología</option>
+              <option>Obstetricia</option>
+              <option>Traumatología</option>
+              <option>Odontología</option>
+              <option>Psicología</option>
+              <option>Nutrición</option>
+              <option>Oftalmología</option>
+              <option>Neurología</option>
+              <option>Endocrinología</option>
+              <option>Urología</option>
+              <option>Gastroenterología</option>
+              <option>Rehabilitación</option>
+              <option>Laboratorio</option>
+              <option>Imágenes diagnósticas</option>
+              <option>Medicina Ocupacional</option>
+              <option>Telemedicina</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Sede de atención</label>
+            <select name="sede" required>
+              <option value="">Seleccionar sede</option>
+              <option>Lima Centro</option>
+              <option>Miraflores</option>
+              <option>San Isidro</option>
+              <option>Lima Norte</option>
+              <option>Lima Sur</option>
+              <option>Lima Este</option>
+              <option>Arequipa</option>
+              <option>Trujillo</option>
+              <option>Chiclayo</option>
+              <option>Piura</option>
+              <option>Cusco</option>
+              <option>Huancayo</option>
+              <option>Iquitos</option>
+              <option>Tacna</option>
+              <option>Puno</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Fecha preferida</label>
+            <input type="date" name="fecha" required />
+          </div>
+          <div class="form-group">
+            <label>Horario preferido</label>
+            <select name="horario">
+              <option>Mañana (8am - 12pm)</option>
+              <option>Tarde (12pm - 6pm)</option>
+              <option>Noche (6pm - 9pm)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Observaciones (opcional)</label>
+          <textarea rows="3" name="observaciones" placeholder="Indícanos alguna observación relevante..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-full">
+          <i class="fas fa-calendar-check"></i> Confirmar Cita
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="pagoModal">
+    <div class="modal-box modal-auth" style="position: relative; overflow: hidden;">
+      
+      <div id="pagoAnimacion" class="pago-animacion-overlay hidden">
+        </div>
+
+      <button class="modal-close" onclick="closeModal('pagoModal')"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon" style="background: linear-gradient(135deg, var(--gold), #fbbf24);"><i class="fas fa-credit-card"></i></div>
+        <h2>Adquirir Plan</h2>
+        <p id="pagoPlanDesc" style="color: var(--blue-mid); font-weight: 600;">Completa tu pago seguro.</p>
+      </div>
+      <form id="pagoForm" onsubmit="submitForm(event, 'pago')">
+        <input type="hidden" name="_subject" value="Nueva compra de PLAN WX">
+        <input type="hidden" name="plan_nombre" id="pagoPlanNombre">
+        <input type="hidden" name="plan_precio" id="pagoPlanPrecio">
+        
+        <div class="form-group">
+          <label>Email de contacto</label>
+          <input type="email" name="email" placeholder="Para enviarte tu recibo" required />
+        </div>
+        <div class="form-group">
+          <label>Método de pago</label>
+          <select name="metodo_pago" id="metodoPagoSelect" onchange="cambiarMetodoPago()" required>
+            <option value="Tarjeta">Tarjeta de Crédito / Débito</option>
+            <option value="PayPal">PayPal</option>
+            <option value="Yape_Plin">Yape / Plin (QR)</option>
+          </select>
+        </div>
+
+        <div id="metodo-tarjeta" class="metodo-grupo">
+          <div class="form-group">
+            <label>Nombre del Titular</label>
+            <input type="text" name="titular" placeholder="Como aparece en la tarjeta" required />
+          </div>
+          <div class="form-group">
+            <label>Número de Tarjeta (Demo)</label>
+            <input type="text" name="tarjeta_ficticia" placeholder="0000 0000 0000 0000" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Expiración</label>
+              <input type="text" name="expiracion" placeholder="MM/AA" required />
+            </div>
+            <div class="form-group">
+              <label>CVV</label>
+              <input type="password" name="cvv" placeholder="123" required />
+            </div>
+          </div>
+        </div>
+
+        <div id="metodo-paypal" class="metodo-grupo" style="display: none;">
+          <div class="form-group" style="text-align: center; margin-bottom: 15px;">
+            <i class="fab fa-paypal" style="font-size: 2.5rem; color: #003087;"></i>
+            <p style="font-size: 0.85rem; color: var(--gray-600); margin-top: 5px;">Paga de forma segura vinculando tu cuenta</p>
+          </div>
+          <div class="form-group">
+            <label>Correo asociado a PayPal</label>
+            <input type="email" name="paypal_email" placeholder="tu_correo@paypal.com" />
+          </div>
+        </div>
+
+        <div id="metodo-yape" class="metodo-grupo" style="display: none;">
+          <div class="form-group" style="text-align: center; margin-bottom: 15px;">
+            <i class="fas fa-qrcode" style="font-size: 3.5rem; color: #7400b8;"></i>
+            <p style="font-size: 0.85rem; color: var(--gray-600); margin-top: 5px;">Genera tu código de compra por internet en la app</p>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Número de celular</label>
+              <input type="tel" name="yape_numero" placeholder="999 999 999" />
+            </div>
+            <div class="form-group">
+              <label>Código de Aprobación</label>
+              <input type="text" name="yape_codigo" placeholder="Ej: 123456" />
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full" style="background: linear-gradient(135deg, var(--green), var(--cyan)); box-shadow: 0 4px 15px rgba(6, 214, 160, 0.4); margin-top: 10px;">
+          <i class="fas fa-lock"></i> Pagar <span id="pagoBtnMonto"></span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="noticiaModal">
+    <div class="modal-box modal-cita">
+      <button class="modal-close" onclick="closeModal('noticiaModal')"><i class="fas fa-times"></i></button>
+      <div class="noticia-modal-content">
+        <img id="noticiaModalImg" src="" alt="Noticia" style="width:100%; height:300px; object-fit:cover; border-radius: 14px; margin-bottom: 20px;">
+        <span class="noticia-cat" id="noticiaModalCat" style="position:relative; display:inline-block; margin-bottom: 12px; background: var(--blue-main); color: white; padding: 4px 12px; border-radius: var(--radius-pill); font-size:0.75rem; font-weight: bold;"></span>
+        <h2 id="noticiaModalTitulo" style="color:var(--blue-deep); margin-bottom:12px; font-family:var(--font-display); font-size: 1.8rem; line-height: 1.2;"></h2>
+        <div class="noticia-meta" style="margin-bottom:24px; color: var(--gray-400); font-size: 0.85rem; display:flex; gap: 15px;">
+          <span><i class="fas fa-calendar" style="color:var(--cyan);"></i> <span id="noticiaModalFecha"></span></span>
+          <span><i class="fas fa-user-md" style="color:var(--cyan);"></i> Especialista WX</span>
+        </div>
+        <p id="noticiaModalResumen" style="color:var(--gray-600); line-height:1.7; font-size: 1rem; margin-bottom: 20px;"></p>
+        
+        <div style="padding: 20px; background: var(--gray-50); border-left: 4px solid var(--blue-main); border-radius: 4px;">
+          <p style="font-size: 0.9rem; color: var(--gray-800); margin-bottom: 10px;"><strong>Nota del Editor:</strong></p>
+          <p style="font-size: 0.85rem; color: var(--gray-600);">Este es un visor de artículos interactivo diseñado para el ecosistema WX. En un entorno de producción final, aquí se desplegará el artículo completo con sus respectivas citas médicas y gráficos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-box modal-auth">
+      <button class="modal-close" onclick="closeModal('loginModal')"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon"><i class="fas fa-user-circle"></i></div>
+        <h2>Iniciar Sesión</h2>
+        <p>Accede a tu historial médico y citas.</p>
+      </div>
+      <form id="loginForm" onsubmit="submitForm(event, 'login')">
+        <div class="form-group">
+          <label>Correo electrónico / DNI</label>
+          <input type="text" placeholder="correo@email.com o DNI" required />
+        </div>
+        <div class="form-group">
+          <label>Contraseña</label>
+          <div class="input-password">
+            <input type="password" id="loginPassword" placeholder="••••••••" required />
+            <button type="button" onclick="togglePassword('loginPassword')"><i class="fas fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="form-row-flex">
+          <label class="checkbox-opt"><input type="checkbox" /> Recordar usuario</label>
+          <a href="#" class="link-forgot" onclick="switchModal('loginModal','recoverModal')">¿Olvidaste tu contraseña?</a>
+        </div>
+        <button type="submit" class="btn-primary btn-full"><i class="fas fa-sign-in-alt"></i> Ingresar</button>
+        <p class="auth-switch">¿No tienes cuenta? <a href="#" onclick="switchModal('loginModal','registerModal')">Regístrate aquí</a></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="registerModal">
+    <div class="modal-box modal-auth">
+      <button class="modal-close" onclick="closeModal('registerModal')"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon"><i class="fas fa-user-plus"></i></div>
+        <h2>Crear Cuenta</h2>
+        <p>Regístrate y gestiona tu salud en línea.</p>
+      </div>
+      <form id="registerForm" onsubmit="submitForm(event, 'register')">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre(s)</label>
+            <input type="text" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label>Apellidos</label>
+            <input type="text" placeholder="Tus apellidos" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="correo@email.com" required />
+          </div>
+          <div class="form-group">
+            <label>Teléfono</label>
+            <input type="tel" placeholder="+51 999 999 999" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>DNI / Documento</label>
+            <input type="text" placeholder="12345678" required />
+          </div>
+          <div class="form-group">
+            <label>Fecha de nacimiento</label>
+            <input type="date" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Contraseña</label>
+            <div class="input-password">
+              <input type="password" id="regPassword" placeholder="Mínimo 8 caracteres" required />
+              <button type="button" onclick="togglePassword('regPassword')"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Confirmar contraseña</label>
+            <div class="input-password">
+              <input type="password" id="regPasswordConfirm" placeholder="Repite tu contraseña" required />
+              <button type="button" onclick="togglePassword('regPasswordConfirm')"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Sede preferida (opcional)</label>
+          <select>
+            <option value="">Selecciona una sede</option>
+            <option>Lima Centro</option>
+            <option>Miraflores</option>
+            <option>San Isidro</option>
+            <option>Arequipa</option>
+            <option>Trujillo</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="checkbox-opt"><input type="checkbox" required /> Acepto los <a href="#">términos y condiciones</a> y la <a href="#">política de privacidad</a></label>
+        </div>
+        <button type="submit" class="btn-primary btn-full"><i class="fas fa-user-plus"></i> Crear mi cuenta</button>
+        <p class="auth-switch">¿Ya tienes cuenta? <a href="#" onclick="switchModal('registerModal','loginModal')">Inicia sesión</a></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="recoverModal">
+    <div class="modal-box modal-auth">
+      <button class="modal-close" onclick="closeModal('recoverModal')"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon" style="background: linear-gradient(135deg, var(--blue-light), var(--blue-main));"><i class="fas fa-unlock-alt"></i></div>
+        <h2>Recuperar Contraseña</h2>
+        <p>Ingresa tu correo para solicitar un enlace de recuperación.</p>
+      </div>
+      <form id="recoverForm" onsubmit="submitForm(event, 'recover')">
+        <input type="hidden" name="_subject" value="Solicitud de Recuperación de Contraseña WX">
+        
+        <div class="form-group">
+          <label>Correo electrónico registrado</label>
+          <input type="email" name="email" placeholder="correo@email.com" required />
+        </div>
+        
+        <button type="submit" class="btn-primary btn-full" style="margin-top: 10px;">
+          <i class="fas fa-paper-plane"></i> Enviar solicitud
+        </button>
+        <p class="auth-switch" style="margin-top: 20px;">
+          <a href="#" onclick="switchModal('recoverModal','loginModal')"><i class="fas fa-arrow-left"></i> Volver a Iniciar Sesión</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">
+    <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+    <div class="toast-text">
+      <strong id="toastTitle">¡Listo!</strong>
+      <span id="toastMsg">Operación completada exitosamente.</span>
+    </div>
+  </div>
+
+
+  <div class="modal-overlay" id="promoModal">
+    <div class="modal-box modal-auth" style="max-width: 550px;">
+      <button class="modal-close" onclick="closeModal('promoModal')"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <div class="modal-icon" style="background: linear-gradient(135deg, var(--cyan), var(--blue-main));">
+          <i class="fas fa-bullhorn"></i>
+        </div>
+        <h2>¡Bienvenido a PROJECT WX!</h2>
+        <p style="color: var(--blue-mid); font-weight: 600;">Novedades y Aviso Importante</p>
+      </div>
+      
+      <div style="padding: 10px 0;">
+        <div style="background: rgba(6, 214, 160, 0.1); border-left: 4px solid var(--green); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+          <h4 style="color: var(--blue-deep); margin-bottom: 5px; font-family: var(--font-display);">
+            <i class="fas fa-newspaper" style="color: var(--green);"></i> Últimas Novedades
+          </h4>
+          <p style="font-size: 0.9rem; color: var(--gray-600); margin:0; line-height: 1.5;">
+            Ya contamos con la nueva plataforma de <strong>Telemedicina 24/7</strong> y resultados de <strong>Laboratorio en Línea</strong>. Explora todas nuestras especialidades médicas.
+          </p>
+        </div>
+
+        <div style="background: var(--gray-50); border: 1px dashed var(--gray-200); padding: 20px; border-radius: 12px; text-align: center;">
+          <i class="fas fa-shield-alt" style="font-size: 2.2rem; color: var(--blue-main); margin-bottom: 12px;"></i>
+          <p style="font-size: 0.95rem; color: var(--gray-800); line-height: 1.6; font-weight: 600; margin: 0;">
+            ESTA ES UNA PÁGINA DEMO. TODAS LAS FUNCIONES ESTÁN ACTIVAS, PRUÉBALAS SIN MIEDO A NADA. NO TENDRÁS RIESGO DE NADA YA QUE LA INFORMACIÓN ESTARÁ COMPLETAMENTE RESGUARDADA Y SIN ENVIAR NADA PRIVADO.
+          </p>
+        </div>
+      </div>
+
+      <button class="btn-primary btn-full pulse-btn" style="margin-top: 20px;" onclick="closeModal('promoModal')">
+        <i class="fas fa-check"></i> Entendido, quiero explorar
+      </button>
+    </div>
+  </div>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
